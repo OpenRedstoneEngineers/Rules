@@ -105,7 +105,7 @@ Scamming refers to misleading users in order to obtain information, money, etc.
 Do not use our platform to sell or promote goods or services.
 
 Some things which may otherwise be considered advertising are permitted if they occur as part of a normal conversation.
-Here are a few example conversations where the "advertising" is permitted:  
+Here are a few example conversations where the "advertising" is permitted:
   
 A: Does anyone have the ip for PopularServer?  
 B: Yeah it's mc.popularserver.fakeip  
