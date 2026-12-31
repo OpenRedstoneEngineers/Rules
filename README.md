@@ -106,18 +106,19 @@ Do not use our platform to sell or promote goods or services.
 
 Some things which may otherwise be considered advertising are permitted if they occur as part of a normal conversation.
 Here are a few example conversations where the "advertising" is permitted:
-> A: Does anyone have the ip for PopularServer?
-> B: Yeah it's mc.popularserver.fakeip
-> A: Cool, thanks
+  
+A: Does anyone have the ip for PopularServer?  
+B: Yeah it's mc.popularserver.fakeip  
+A: Cool, thanks  
 
-> A: Where should I go to learn about adders?
-> B: If you can't find anyone to teach on ORE, I have a tutorial on adders here: youtube\.com/notarealvideolink
-> A: Nice, thanks for the link
+A: Where should I go to learn about adders?  
+B: If you can't find anyone to teach on ORE, I have a tutorial on adders here: youtube\.com/notarealvideolink  
+A: Nice, thanks for the link  
 
-> A: What have you been up to?
-> B: I've just been working on this new game, I've gotten pretty far into it
-> A: ooo nice, got a link to it?
-> B: Yeah, here it is: www.example.com but keep in mind it's still in beta
+A: What have you been up to?  
+B: I've just been working on this new game, I've gotten pretty far into it  
+A: ooo nice, got a link to it?  
+B: Yeah, here it is: www.example.com but keep in mind it's still in beta  
 
 ### Do not run any sort of bot on ORE.
 For purposes of this rule, a bot is defined as any program or software which uses an account (Minecraft, Discord, etc.) and/or connection (such as to IRC) to operate automatically in a way which interacts with other users.
